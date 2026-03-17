@@ -1,0 +1,9 @@
+{
+    "python.analysis.extraPaths": [
+        "submodules/realsense_utils2",
+        "submodules/apriltag_bundle_detector_public",
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python.terminal.activateEnvironment": false
+}

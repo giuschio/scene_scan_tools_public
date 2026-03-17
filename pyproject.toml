@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scene_scan_tools2"
+version = "0.1.0"
+description = "Utilities for scene scanning workflows."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "scipy",
+  "opencv-python",
+  "open3d",
+  "PyYAML",
+]
+authors = [
+  { name = "Giulio Schiavi", email = "giuschio98@gmail.com" },
+]
+
+[project.urls]
+Repository = "https://github.com/giuschio/scene_scan_tools_public"
+
+[project.optional-dependencies]
+camera = [
+  "pyapriltags",
+  "pyrealsense2",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
